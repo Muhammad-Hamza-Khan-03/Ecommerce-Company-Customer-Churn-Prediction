@@ -1,3 +1,39 @@
+# E-commerce Customer Churn Prediction
+
+An academic team project applying **Data Science, classification, feature selection, and model explainability** to customer churn.
+
+[Case study](https://hamza-khan-portfolio.hamzakhan102003.chatgpt.site/projects/churn-prediction/) · [Portfolio](https://hamza-khan-portfolio.hamzakhan102003.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
+
+## Project at a glance
+
+- **Data:** the report describes a Kaggle dataset with 5,631 rows and 20 columns.
+- **Methods:** preprocessing, exploratory analysis, class balancing, model comparison, RFECV, and hyperparameter search.
+- **Interpretability:** SHAP and LIME analysis.
+- **My contribution:** preprocessing, model comparison, and analysis as part of the academic team credited in the original report below.
+- **Status:** archived academic study, not a deployed retention product.
+
+## Results recorded in the original report
+
+| Model after RFECV | Accuracy | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|
+| Random Forest | 0.976945 | 0.975496 | 0.977778 | 0.976636 |
+| XGBoost | 0.977522 | 0.980000 | 0.974269 | 0.977126 |
+
+These are historical report values, not newly reproduced results. Review the notebook split, resampling, and feature-selection order before interpreting generalisation performance. The report does not demonstrate production customer retention or revenue impact.
+
+## Inspect the analysis
+
+1. Start with [Ecommerce Churn EDA.ipynb](./Ecommerce%20Churn%20EDA.ipynb).
+2. Review [Processing.ipynb](./Processing.ipynb).
+3. Compare [Classification_Models_default.ipynb](./Classification_Models_default.ipynb) with [Classification_Models_Feature_Extracted.ipynb](./Classification_Models_Feature_Extracted.ipynb).
+4. Check dependencies and dataset paths inside each notebook before running it in a Jupyter environment.
+
+## Original academic report
+
+The report below retains the team credits, analysis, figures, and historical discussion.
+
+---
+
 E-commerce Churn Prediction Report
 
 Members:
