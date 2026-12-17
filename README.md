@@ -21,6 +21,10 @@ Academic team notebook comparing customer-churn classifiers through data cleanin
 
 These are historical report values, not newly reproduced results. Review the notebook split, resampling, and feature-selection order before interpreting generalisation performance. The report does not demonstrate production customer retention or revenue impact.
 
+## Explainability
+
+The XGBoost and Random Forest comparisons use feature selection, class balancing and cross-validation. SHAP and LIME illustrate churn explainability: SHAP describes how features contribute to predictions, while LIME approximates individual predictions. This is an academic example of explainable AI, not a deployed retention system.
+
 ## Inspect the analysis
 
 1. Start with [Ecommerce Churn EDA.ipynb](./Ecommerce%20Churn%20EDA.ipynb).
