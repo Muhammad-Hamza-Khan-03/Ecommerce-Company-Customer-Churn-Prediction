@@ -1,8 +1,8 @@
 # E-commerce Customer Churn Prediction
 
-An academic team project applying **Data Science, classification, feature selection, and model explainability** to customer churn.
+Academic team notebook comparing customer-churn classifiers through data cleaning, feature engineering, class balancing, RFECV, cross-validation and hyperparameter search. XGBoost and Random Forest are included; SHAP and LIME illustrate model explanations.
 
-[Case study](https://hamza-khan-portfolio.hamzakhan102003.chatgpt.site/projects/churn-prediction/) · [Portfolio](https://hamza-khan-portfolio.hamzakhan102003.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
+[Case study](https://muhammadhamzakhan.vercel.app/projects/churn-prediction/) · [Portfolio](https://muhammadhamzakhan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
 
 ## Project at a glance
 
